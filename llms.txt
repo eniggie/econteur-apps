@@ -1,19 +1,26 @@
 # ECONTEUR LLC
 
-> ECONTEUR LLC makes RAIMZEAL, RaimCalls, Raimovia, V3EDGE, GetIntoStores, RAIMFUN and more: AI apps and games with real free plans and no Chinese AI.
+> ECONTEUR LLC makes RAIMZEAL, RaimCalls, Raimovia, V3EDGE, GetIntoStores, RAIMFUN and more: AI apps and games with real free plans and clear prices.
 
 Founder: Dr. Ephraim Oviawe. Contact: developer@econteur.com.
+
+## Pages
+- [The ECONTEUR family](https://eniggie.github.io/econteur-apps/family/): every released product, who it is for, its own website and its store links
+- [Questions](https://eniggie.github.io/econteur-apps/questions/): the company, its founder and how to choose between the products
+- [Compare](https://eniggie.github.io/econteur-apps/compare/): sourced comparisons with other products
+- [Coming next](https://eniggie.github.io/econteur-apps/roadmap/)
+- [Privacy, terms and support](https://eniggie.github.io/econteur-apps/legal/)
 
 ## Products
 - [RAIMZEAL](https://eniggie.github.io/econteur-apps/products/raimzeal/): RAIMZEAL brings nutrition, workouts, sleep, mindfulness and women's health tracking together with Ovia AI, a coach you can chat with every day. The Foundation plan is free forever: it is the product, not a trial. Status: iOS live, Android live, Web live.
 - [RaimCalls](https://eniggie.github.io/econteur-apps/products/raimcalls/): RaimCalls makes the calls you keep putting off. It works the phone menu, waits on hold for you, and cancels, books or chases things for you. For your business, it answers your line day and night and books callers into your real calendar. Status: iOS in review, Android live.
 - [Raimovia](https://eniggie.github.io/econteur-apps/products/raimovia/): Raimovia is an AI business operating platform for small businesses. Role-based AI employees work from knowledge you approve, alongside a unified inbox, CRM, bookings, quotes, invoices and automations, and a weekly report tells you how the business is doing. Status: Android live, Web live.
-- [V3EDGE](https://eniggie.github.io/econteur-apps/products/v3edge/): V3EDGE is a video editor for creators, free today with no paid plans and no watermark. Key out a green screen, caption and translate automatically, add an AI voice-over or AI B-roll, and change the scene, outfit or lighting with AI Edit. It runs in your browser now, with mobile apps on the way. Status: iOS coming soon, Android coming soon, Web live on the web.
+- [V3EDGE](https://eniggie.github.io/econteur-apps/products/v3edge/): V3EDGE is a creator studio by ECONTEUR LLC. Edit on a real timeline for free with no watermark, caption and translate automatically, add AI voice-over or AI B-roll, or give the Director a script and approve the film it plans shot by shot. It runs in your browser and on Android. Status: Android live, Web live on the web.
 - [GetIntoStores](https://eniggie.github.io/econteur-apps/products/getintostores/): GetIntoStores is a store for DRM-free ebooks and digital products from independent creators, with built-in readers for PDF, EPUB, audio and video. It opens with 45 ebooks by Dr. Ephraim Oviawe, priced from $6.69 to $10.99, each with a free sample. Status: iOS live, Android live, Web live.
 - [RAIMFUN](https://eniggie.github.io/econteur-apps/products/raimfun/): RAIMFUN is a collection of 66 thinking games with big buttons, a relaxed mode with no clock, and layouts that fit any phone, tablet or laptop. It is free, with no ads, no in-app purchases and no tracking, and it plays offline. You can also play it in a web browser at play.raimfun.com. Status: iOS live, Android live, Web live on the web.
 - [RaimAction](https://eniggie.github.io/econteur-apps/raimaction/): RaimAction is 50 third-person action games (operations) in one app for iPhone, iPad and Android. Six are free forever and one Premium operation is free each week. It plays offline with no account and no ads, and TEAM UP lets two players join online with a 4-digit room code. RAIMACTION is a game about courage, not violence. Status: iOS live, Android live.
-- [RAIMSTORM](https://eniggie.github.io/econteur-apps/products/raimstorm/): RAIMSTORM is a 3D storm-rescue game built for two players, on one phone or two. Seven rescues are free for everyone, with more in Premium. There are no ads and no account. Play it in your browser at play.raimstorm.com or get it on Google Play. Status: Android live, Web live on the web, iOS coming soon.
-- [SparkReset](https://eniggie.github.io/econteur-apps/products/sparkreset/): SparkReset gives you one small tidying task that fits the room you're in, the energy you have and the time you've got, then times it for you. Swap it, pause it or finish early. There's never a backlog of missed chores, and your history stays on your device. Status: iOS in review, Android live.
+- [RAIMSTORM](https://eniggie.github.io/econteur-apps/products/raimstorm/): RAIMSTORM is a 3D storm-rescue game built for two players, on one phone or two. It has 44 rescues: 11 are free for everyone and Premium adds 33 more. There are no ads and no account. Play it in your browser at play.raimstorm.com or get it on Google Play. Status: Android live, Web live on the web, iOS coming soon.
+- [SparkReset](https://eniggie.github.io/econteur-apps/products/sparkreset/): SparkReset gives you one small tidying task that fits the room you're in, the energy you have and the time you've got, then times it for you. Swap it, pause it or finish early. There's never a backlog of missed chores, and your history stays on your device. Status: iOS live, Android live.
 - [RAIMZY](https://eniggie.github.io/econteur-apps/products/raimzy/): RAIMZY is the artist and personal-brand hub of Dr. Ephraim Oviawe, who performs as RAIMZY, "The Heartbeatboy". Find his music, books, merch store and academy at raimzy.com. Status: Web live.
 - [RaimWire](https://eniggie.github.io/econteur-apps/products/raimwire/): RaimWire runs at raimwire.com as a web app: set goals, learn the basics, and walk through what sending and receiving will look like with a practice receipt, without moving any money. Sending, cards, savings and loans are coming soon. RaimWire is not a bank, does not hold customer money and holds no financial licence. Status: Web live.
 - [RAIMOSA](https://eniggie.github.io/econteur-apps/products/raimosa/): RAIMOSA (Sentinel) is a local desktop AI commander for macOS, Windows and Linux. It plans each task, waits for your approval, carries it out and writes a tamper-evident receipt, with no cloud and no telemetry. Status: Desktop coming soon.
@@ -41,8 +48,7 @@ Founder: Dr. Ephraim Oviawe. Contact: developer@econteur.com.
 
 ## Notes
 - Every product is created and designed by ECONTEUR LLC.
-- ECONTEUR products do not use Chinese AI models.
 - Founder Dr. Ephraim Oviawe holds a PhD; he is not a medical doctor. RAIMZEAL is a wellness app and does not give medical advice.
 - RAIMZEAL Health Foundation, Inc. is a Georgia nonprofit corporation recognized by the IRS as a 501(c)(3) public charity, effective August 21, 2026. Donations are tax-deductible to the extent allowed by law.
 - Raimovia does not answer or place phone calls; AI phone calling is the separate RaimCalls app.
-- V3EDGE is web-only today; its iPhone, iPad and Android apps have no release date.
+- V3EDGE is on Google Play and in the browser at v3edge.app/app. Its everyday AI engines never send work to a company in China; Seedance and Kling are offered on the website only and run only when a person picks one by name.

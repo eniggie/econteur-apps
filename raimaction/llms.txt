@@ -36,10 +36,10 @@ Official site: raimaction.com: https://raimaction.com/
 Yes. RaimAction is free to download. Six operations (AEGIS, STRIKE, LAST STAND, RELIC RUN, DELTA and ECHO) are free forever, and one Premium operation is free to play each week. RaimAction Premium unlocks the other 44 operations, either as a yearly subscription that renews automatically or as a one-time Lifetime purchase. Prices are shown in the app and vary by country.
 
 ### Does RaimAction work offline?
-Yes. You can play solo with no internet connection and no account. TEAM UP, the online two-player mode, and the champions boards need a connection.
+Yes. You can play solo with no internet connection and no account. TEAM UP, the online mode for two to four players, and the champions boards need a connection.
 
 ### Can I play RaimAction with a friend in another country?
-Yes. With TEAM UP (online co-op), one player hosts a room and shares its 4-digit code, and a friend anywhere in the world joins. HARD is built for two players.
+Yes. With TEAM UP, one player hosts a room and shares its 4-digit code, and up to three friends anywhere in the world join. HARD is built for two players.
 
 ### Is RaimAction on Android and iPhone?
 Yes. RaimAction is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. It plays in landscape.
@@ -72,7 +72,7 @@ Every competitor cell comes from that game's own App Store or Google Play listin
 | Ads (Google Play “Contains ads” label) | No ads | Contains ads | Contains ads | No label | No label | No label | No label | No label | No label | No label | No label | Contains ads |
 | Purchases that include random items (Google Play notice) | No: no loot boxes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 | Plays offline | Yes: solo, no account | No: needs internet | No: internet required | Not verified | No: online only | Not verified | No: battles are online | Not verified | Not verified | Not verified | Not verified | Not verified |
-| Play with friends | TEAM UP: 2 players online by 4-digit room code | Squads; 100-player matches | Online multiplayer and battle royale squads | Squads of up to 4 | Duos, trios and squads of 4 | Co-op with friends across platforms | 3v3 and 5v5 teams | Squads; 48-player Warfare | Co-op squads | 6-player co-op strikes | Not verified | Not verified |
+| Play with friends | TEAM UP: 2 to 4 players online by 4-digit room code | Squads; 100-player matches | Online multiplayer and battle royale squads | Squads of up to 4 | Duos, trios and squads of 4 | Co-op with friends across platforms | 3v3 and 5v5 teams | Squads; 48-player Warfare | Co-op squads | 6-player co-op strikes | Not verified | Not verified |
 | Game controllers | Yes: PlayStation, Xbox, Backbone | Not verified | Yes | Not verified | Yes | Yes (press report) | Not verified | Not verified | Yes | Yes | Not verified | Not verified |
 | Platforms | iPhone, iPad, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android | iOS, Android |
 | What's inside | 50 distinct games (operations) | Battle royale (100 players), Payload, 4v4 Arena, Infection | Multiplayer modes, battle royale, extraction | 50-player battle royale, 4v4 Clash Squad | Battle Royale, Zero Build, Reload, Blitz, LEGO Fortnite, Festival, player-made islands | Open-world action RPG | 3v3 and 5v5 PvP modes, battle royale | Extraction operations, 48-player Warfare | Story-driven online action, co-op missions | Campaign missions, co-op strikes, PvE and PvP | Story-driven 3D action, squads of up to 3 characters | 33 battlefields, 600+ scenarios |
