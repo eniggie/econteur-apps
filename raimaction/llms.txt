@@ -5,7 +5,7 @@
 RAIMACTION is a game about courage, not violence: face what you fear, keep your mind busy, and outthink the challenge in front of you.
 
 Official page: https://eniggie.github.io/econteur-apps/raimaction/
-Made by: ECONTEUR LLC (founder Dr. Ephraim Oviawe, who performs as RAIMZY). Contact: developer@econteur.com.
+Made by: ECONTEUR LLC (founder Dr. Ephraim Oviawe, who performs as RAIMZY). Contact: email@econteur.com.
 Download on the App Store: https://apps.apple.com/us/app/raimaction/id6808669604
 Get it on Google Play: https://play.google.com/store/apps/details?id=com.raimzy.raimaction
 Official site: raimaction.com: https://raimaction.com/
