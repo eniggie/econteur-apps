@@ -222,3 +222,13 @@ td sup a,th sup a{text-decoration:none;color:var(--violet);font-size:11px;margin
 .qa-more{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0}
 .qa-more a{font-weight:600;font-size:1.08rem;padding:10px 0;color:var(--violet)}
 @media(max-width:760px){.fam-grid,.qa-jump ol{grid-template-columns:minmax(0,1fr)}}
+/* ECONTEUR family footer + guides (2026-12-09) */
+.fam-foot{margin:26px 0 10px;padding-top:18px;border-top:1px solid rgba(127,127,127,.25)}
+.fam-foot h4{margin:0 0 10px}
+.fam-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));font-size:15px;color:var(--muted)}
+.fam-foot li a{font-weight:600}
+.guide-body{max-width:46em;margin-top:26px}
+.guide-body h2{font-size:clamp(1.4rem,3vw,1.9rem);margin:34px 0 10px}
+.guide-body h3{font-size:1.15rem;margin:22px 0 6px}
+.guide-body p,.guide-body li{font-size:1.08rem;line-height:1.7}
+.guide-list{padding-left:1.2em}

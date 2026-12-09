@@ -1,6 +1,9 @@
 
 # Internal tools and agent files: never published (backup: private repo eniggie/econteur-hub-tools)
-tools/
+tools/*
+# The hub generator is tracked in this PRIVATE source repo (2026-12-09); publish-public.sh never ships tools/.
+!tools/hub/
+tools/hub/*.bak-*
 .claude/
 .env*
 *.p8
