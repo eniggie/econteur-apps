@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="ECONTEUR E mark">
+  <defs>
+    <linearGradient id="eg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/><stop offset=".28" stop-color="#f6c443"/>
+      <stop offset=".55" stop-color="#d99a1c"/><stop offset=".8" stop-color="#f3c14a"/><stop offset="1" stop-color="#a8680c"/>
+    </linearGradient>
+    <linearGradient id="eedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#8a5208"/>
+    </linearGradient>
+    <linearGradient id="sv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8d93a0" stop-opacity="0"/><stop offset=".25" stop-color="#c9ced8"/>
+      <stop offset=".6" stop-color="#ffffff"/><stop offset="1" stop-color="#b9bfcb"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffd257" stop-opacity=".9"/><stop offset="1" stop-color="#ffb800" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- back half of orbit -->
+  <path d="M206 40 C 160 8, 70 30, 40 98" fill="none" stroke="url(#sv)" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  <!-- italic E -->
+  <g transform="translate(16 0) skewX(-16)">
+    <path d="M98 34 H193 L188 60 H127 L122 86 H176 L171 108 H118 L113 138 H178 L173 166 H74 Z" fill="url(#eg)" stroke="#9a5f0a" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M101 38 H188 L186 46 H103 Z" fill="#fff8dc" opacity=".6"/>
+    <path d="M78 162 L101 38" stroke="#fff3c8" stroke-width="2" opacity=".5"/>
+  </g>
+  <!-- front half of orbit sweeping under the E, rising to the star -->
+  <path d="M40 98 C 24 142, 66 170, 118 160 C 168 150, 206 104, 212 46" fill="none" stroke="url(#sv)" stroke-width="7" stroke-linecap="round"/>
+  <!-- star -->
+  <circle cx="212" cy="32" r="20" fill="url(#glow)"/>
+  <path d="M212 12 L216.5 27.5 L232 32 L216.5 36.5 L212 52 L207.5 36.5 L192 32 L207.5 27.5 Z" fill="#fff6d0"/>
+</svg>
